@@ -5,5 +5,8 @@ game=/Volumes/TrascendSSD/UJAPI
 [code]
 sources="script/"
 
+[map]
+root=model/
+
 [build]
 uglify=1
