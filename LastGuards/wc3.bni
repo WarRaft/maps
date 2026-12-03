@@ -3,3 +3,8 @@ game="/Volumes/TrascendSSD/Warcraft III (Vanilla)/Warcraft III 1.26a Full (EN)"
 
 [map]
 root=LG_0.911opt.w3x
+
+// The map built (and published to WarRaft: "WC3: Publish to WarRaft",
+// the version and the post written to [publish] here).
+[build]
+out=build/LastGuards.w3x
