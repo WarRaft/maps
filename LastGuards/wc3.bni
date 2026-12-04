@@ -8,3 +8,7 @@ root=LG_0.911opt.w3x
 // the version and the post written to [publish] here).
 [build]
 out=build/LastGuards.w3x
+
+[publish]
+version=1.0.5
+post=6b115dfcbf3964768d70d26a
